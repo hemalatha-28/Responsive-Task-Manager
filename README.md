@@ -42,6 +42,3 @@ The UI is clean, minimal, and responsive — optimized for both desktop and mobi
 - **Hosting:** GitHub Pages
 
 ---
-
----
-
